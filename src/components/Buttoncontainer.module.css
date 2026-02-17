@@ -1,0 +1,15 @@
+.buttoncontainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.buttoncontainer button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #3a3a5c;
+  color: white;
+  transition: 0.2s ease;
+}

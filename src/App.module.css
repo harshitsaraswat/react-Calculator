@@ -1,0 +1,22 @@
+.calculator {
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #1e1e2f;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  color: whitesmoke;
+   font-size: 20px;
+   font-weight: bold;
+}
+
+/* Hover Effect */
+.buttoncontainer button:hover {
+  background-color: #57578a;
+  transform: scale(1.05);
+}
+
+/* Active Click Effect */
+.buttoncontainer button:active {
+  transform: scale(0.95);
+}
